@@ -1,5 +1,156 @@
 # Eternal Game
 
-A year-by-year life in 2000 BC. Open the site and play in the browser. Your place in the story is kept in this browser.
+A text-and-choices life, year by year. You are a man of twenty in **2000 BC**, in **Danuwika** on the west bank of the Danu (the Dnipro), among the Danu folk. This version plays from age 20 in 2000 BC through age 120 in 1900 BC.
 
-https://jace1911.github.io/eternal-game/
+The art is placeholder: flat shapes, a muted earth palette, no music. The home ground is a small top-down map. The wider world is only names you have heard.
+
+## Run it
+
+```bash
+npm install
+npm run dev
+```
+
+Open the URL Vite prints (usually `http://localhost:5173`) in a desktop browser or a phone-sized window.
+
+To play with no install and no server, open `eternal-game.html` directly in Chrome or Edge on a PC, or in the phone's browser. That file is the whole game: script, styles, and fonts are inside it, and saves stay in the browser. Rebuild it with:
+
+```bash
+npm run build:html
+```
+
+The file is written to `dist-single/eternal-game.html`.
+
+A normal production build, for a static host or a later Capacitor wrap:
+
+```bash
+npm run build
+npm run preview
+```
+
+`npm run sim` plays several lives from age 20 through 120. It checks the story beats, the raid gate, that skills never fall, that a dead person is never shown as if they were still here, that a focused 60-year hunter masters only a handful of skills, and that the same scene does not keep returning.
+
+The build uses a relative asset path so the same `dist/` folder can later be wrapped with Capacitor for iPhone and Android. Nothing here is wired to Capacitor yet. Saves use `localStorage` (`src/engine/save.ts`); a native wrapper should swap that module for device storage, because a browser can clear site data.
+
+## How to play
+
+Each year gives you **ten action points**. Your work takes its share before anything else:
+
+| Work | Points |
+|---|---|
+| No trade | 0 |
+| Landowner | 1 |
+| Elder | 2 |
+| Leader | 4 |
+| Hunter, farmer, fisher, or merchant | 5 |
+| Carpenter | 5 |
+| Copper worker (smith) | 6 |
+| Apprentice or soldier | 7 |
+| A campaign | 9 |
+
+Flint working and pottery, which are not in that confirmed table, cost **5** when you practice them as your own trade. That cost is a guess; see below.
+
+One point is about five weeks. Watching a craft alone is 2, and it moves a skill much more slowly than a teacher. Family lessons are 1. A season of courtship is 1. An afternoon with the person you are courting, or an evening at home, is free because it changes the relationship. Hiding a stash is not offered while he still lives in the first village, and the meadow camp still counts as that village. What you do not spend is gone at the year's end, and the next year starts with the same choices if they still fit. Skills are hidden on a scale of 0–100 and shown only as words, from "only a beginning" through "a master's hand." Watching alone stops at "practiced" for skills you can figure out, and at "only a beginning" for pottery and copper until someone has shown you the fire. The village is described in words — a full village, stores adequate, defense modest, mood content — not in counts. Your standing is a phrase. After 33, so is the talk about you. The year ending also carries a short "Family this year" and "The village," so the houses stay present even in a quiet year.
+
+You may ask one villager a year to teach you: Torv, Olna, Bren, Hesta, Gavor, or Ayos. They may take you fully, take you only part of the time, or refuse. Once a year you may offer furs to be excused from the work. The elders do not tell you their price.
+
+**Keep to the work until something matters** skips quiet years. It stops for the omen years, the age-33 hunt, a death close to you, a birth, and anything else that has no safe default.
+
+The game keeps an autosave on this device, and three slots you can mark from **Remember**. Memories are the journal. You cannot read or write yet; the screen is what you carry in your head.
+
+## What this version contains
+
+- The opening at age 20 (2000 BC) and the choice to stay with Darun or seek a teacher.
+- The yearly loop: work, the points above, 0–2 events, then a one-line year ending with up to two smaller lines.
+- Courtship, marriage, births, and infant loss. Parents and a wife cannot die before the end of age 33. Siblings are in mild danger. Children are not protected.
+- The omen years at 29, 30, 31, and 32, then the shortage, the blackout in the wild, the waking, and who you tell.
+- Play continues to age 120, in 1900 BC, and then pauses.
+- After 33 the years run on to 120: family aging and deaths, children and grandchildren, raids on the village only from age 40, captivity if a fight goes badly, and the village changing around a man who does not. The only pause is at the end of age 120.
+
+Village attacks are rejected before age 40 even if a later event file tries to schedule them. The ids are SV-052, SV-053, SV-072, SV-073, SV-118, SV-119, SV-120, SV-121, SV-161, and SV-162. A raid you choose to join (SV-075) can happen.
+
+### Sheet rows this version plays
+
+116 of the 175 sheet rows have a playable card, including the village life, hardship, feud, feast, wedding, and later-craft rows. Four scenes that are not on the sheet live in `src/data/extra-events.json` (`EX-teach`, `EX-birth`, `EX-lean`, `EX-friend`). 53 cards carry more than one telling, so a hunt, a season, or a sickness does not repeat the same paragraph.
+
+SV-001 is the shape of the year ending, not a card of its own. Rows held back are the ones that would empty the village, send him across the sea, or belong to the next century (horse riders, spoke-wheeled carts, the Donets mine, the wolf-pelt brotherhood). All 175 sheet rows stay in `src/data/sheet-events.json`.
+
+## How to add an event
+
+Content is data. The engine does not have a function per event.
+
+1. The sheet export lives in `data/sheets/starting-village-events.csv`. `npm run data` (also run automatically before `dev` and `build`) rewrites `src/data/sheet-events.json` and `src/data/names.json` from the CSVs.
+2. Playable cards are authored in `scripts/content.mjs` and written to `src/data/runtime-events.json`.
+3. You can add or replace a card without editing that script. Put an object in `src/data/extra-events.json`. An `id` that already exists replaces the built-in card. Then run `npm run data`.
+
+A card looks like this:
+
+```json
+{
+  "id": "SV-200",
+  "sheetId": "SV-065",
+  "implemented": true,
+  "type": "popup",
+  "pool": true,
+  "title": "A second stranger",
+  "scene": "hearth",
+  "text": "Another lone man comes up the bank at dusk.",
+  "minAge": 21,
+  "maxAge": 40,
+  "weight": 3,
+  "cooldown": 5,
+  "echo": "A second stranger asked for a night's shelter.",
+  "choices": [
+    {
+      "id": "feed",
+      "label": "Feed him",
+      "text": "You feed him. He leaves in the morning.",
+      "effects": [{ "op": "standing", "delta": 1 }]
+    }
+  ]
+}
+```
+
+`minAge`, `maxAge`, `age`, and `storyAtAge` are the real gates. The sheet's "When it can happen" prose is kept on each row for people; the engine does not parse it at play time. Effects the engine understands include `skill`, `language`, `standing`, `suspicion`, `bond`, `mood`, `resources`, `defense`, `population`, `wealth`, `flag`, `journal`, `item`, `wound`, `queue`, `marry`, `birth`, and `deathWake`. A choice may also carry a `check` (`skill` and `dc`, or `chance`), an `injury` pair of outcomes, or a `combat` block with `win`, `hurt`, and `lose`. Skills and languages only rise. A negative skill change is ignored.
+
+`scene` picks the colored band on the card: `village`, `hearth`, `forest`, `river`, `night`, `lights`, `hunt`, `mound`, `feast`, `storm`, `fire`, `trade`, `wedding`, `copper`, `encounter`, `revive`, `grief`, `field`.
+
+Give a dangerous card `"quiet": true` on the choice that means "keep your head down", or set `"stopFast": true` if fast-forward must stop and ask.
+
+## Rules that had to be guessed
+
+The design doc and the sheet disagree in a few places, or they leave a number open. Newest decisions win. Where they still don't say, this version does the following:
+
+- **Flint and pottery cost 5** action points as a job. The sheet proposed 4 or 5 and it was never confirmed. Apprenticeship to any of those trades still costs 7.
+- **"Year 33" means the year he is 33**, which is 1987 BC, not the 33rd year since the start. Age 20 is 2000 BC. A raid on the village is allowed from age 40 onward, reading "before year 40" as the years before that birthday and "after year 40" on the sheet as the same threshold.
+- **Before age 33 a lost fight or a goring costs him and may spoil the year's food.** He blacks out. He does not hear, from the telling or from himself, that he died. At 33 the same thing happens in the wild, and he wakes with the wound closed. Later losses are told the same way. Other people's deaths are stated plainly.
+- **Teacher odds** are not in the design. This version uses a full apprenticeship 40% of the time, part of the time 35%, and a refusal 25%.
+- **Masterful work** (85 or higher on the hidden scale) lowers that job's point cost by 1, to a minimum of 1. A full year at a trade is worth about +8 at the start and about +1 or +2 near the top. A teacher doubles that, up to the teacher's own level.
+- **Courtship** is 1 point for a season of it. An afternoon with her is free, and it still moves the courtship. A walk around the village is not a yearly choice. A stash waits until he has left the first village for good.
+- **The copper teacher is Ayos**, as in the design doc. The names sheet's proposed rename survived the export spelled the same way. Torv was not renamed.
+- **The home map is canvas**, not Phaser or Pixi. It is one village and its walks. A scene library can wrap the travel map when that map opens.
+- **Suspicion is tracked from the start and shown only after the encounter**, as a phrase.
+- **Infant loss** is possible and not rare (about one birth in five or six, lower if Medra is fetched). It is not every birth. A wife does not die in childbirth in this slice.
+- If you do not type a name, you are **Nerto**.
+
+## How to add an event image
+
+Every narrative card looks for a picture next to `index.html` (the same folder, no subfolder). The file is not inside the HTML.
+
+Name it `scene-<eventId>.jpg`. For event `SV-080` that is `scene-SV-080.jpg`. Use a 16:9 frame, about 1280×720, and keep the file under 250 KB. The phone crops it with `object-fit: cover`.
+
+Until that file exists, the card uses `scene-generic.jpg`. If a request fails, that id is remembered for the rest of the session and later cards skip the missing file. A missing generic file leaves a dark earth-tone gradient in the box.
+
+Several events can share one picture. On the event, set `image` to the filename:
+
+```json
+"image": "scene-wedding.jpg"
+```
+
+That name replaces `scene-<eventId>.jpg` for that card. The alt text is the event title.
+
+The ids and titles are listed in `docs/scene-image-ids.txt`, one scene per line.
+
+## Layout
+
+`src/engine` is the year, the effects, and the gates. It does not know about HTML. `src/ui.ts` and `src/map.ts` are the screen. `src/data/runtime-events.json` is what a played year reads. `data/sheets` is the source export of the Starting Village sheet.

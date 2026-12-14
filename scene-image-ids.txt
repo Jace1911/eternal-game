@@ -1,0 +1,162 @@
+EX-after-avoid — A path around you
+EX-after-bless — A blessing
+EX-after-dare — A dare
+EX-after-legend — The story they were told
+EX-arrive-ford — The ford camp
+EX-ask-leave — They ask you to leave
+EX-birth — A birth in another house
+EX-child-ask — Why don't you age
+EX-child-older — Older than his father
+EX-court-warm — She looks at you
+EX-crisis — The council fire
+EX-deathbed — A child's deathbed
+EX-feign-slip — The ash fails
+EX-forced-out — They put you out
+EX-fort-ask — A line around the village
+EX-fort-ditch — The ditch
+EX-fort-gate — The gate and the pen
+EX-fort-held — Broken at the wall
+EX-fort-thorn — The thorn line closes
+EX-fort-wall — Oak on the bank
+EX-fort-watch — The night watch
+EX-fort-years — The man who kept building
+EX-friend — A friend, or a rival
+EX-grace — A light word
+EX-grand-spirit — Not a grandfather
+EX-lean — A lean sharing
+EX-ore-trip — The copper hills
+EX-road-day — On the road
+EX-signs-field — In the field
+EX-signs-hearth — At your own hearth
+EX-signs-kin — Beside the fact
+EX-signs-memory — The settled question
+EX-signs-name — The other name
+EX-signs-peer — A pointed word
+EX-signs-rumor — Names for it
+EX-signs-trade — A tale from down the river
+EX-signs-winter — Who the winter took
+EX-signs-young — Do not stare
+EX-teach — Passing a craft on
+EX-wed-day — A day with your wife
+SV-002 — A quiet year
+SV-003 — An ordinary year
+SV-004 — A skill
+SV-005 — A good hunt
+SV-006 — A poor hunt
+SV-007 — A great kill
+SV-008 — Broken gear
+SV-009 — A bad step on the hunt
+SV-010 — The fur year
+SV-011 — A cheated count
+SV-013 — The work of the village
+SV-014 — The river in the fields
+SV-016 — The fish
+SV-017 — The making of things
+SV-018 — Someone looks back
+SV-019 — The courtship shifts
+SV-021 — The marriage, this year
+SV-022 — Her kin
+SV-023 — He kept to himself
+SV-024 — She looks at your face
+SV-029b — Grown
+SV-030 — A child falls sick
+SV-040 — The village gathers
+SV-041 — Visitors
+SV-042 — A dispute
+SV-043 — Who speaks for the village
+SV-044 — A tie with another group
+SV-045 — Raising a building
+SV-046 — A hard year
+SV-047 — Weather that takes
+SV-048 — Something at the edge
+SV-049 — Fire in a house
+SV-050 — Sickness in the village
+SV-052 — The trading path
+SV-055 — Nothing looks different
+SV-056 — The fever passes you
+SV-057 — You look well
+SV-059 — You look the same
+SV-060 — Tracks
+SV-061 — It charges
+SV-062 — Another party's trail
+SV-063 — Darun is hurt
+SV-064 — A trade trip
+SV-065 — A stranger at dusk
+SV-067 — Washed out of the bank
+SV-068 — The water rises
+SV-069 — The grass is burning
+SV-070 — A sick stranger
+SV-072 — The river crossing
+SV-073 — Cattle in the night
+SV-074 — A demand
+SV-075 — The young men are going
+SV-076 — They saw the wound
+SV-077 — A family comes to speak
+SV-078 — The bride-price
+SV-079 — Jealousy
+SV-080 — The birth
+SV-082 — Mira
+SV-083 — A death
+SV-084 — A dispute
+SV-085 — The elders' council
+SV-086 — A feast
+SV-087 — An offer to learn
+SV-088 — A family at the edge
+SV-089 — Left unguarded
+SV-090 — In the wild
+SV-090W — The dark, and after
+SV-091 — After
+SV-092 — A question
+SV-100 — Your twentieth year
+SV-102 — Part of the time
+SV-103 — The apprenticeship
+SV-107 — News from upriver
+SV-108 — Sounds in the trees
+SV-109 — Lights
+SV-110 — The changed place
+SV-111 — The stores are short
+SV-113 — A bear
+SV-114 — A drive
+SV-115 — The other party
+SV-116 — Waking
+SV-117 — Under the bandage
+SV-118 — Raiders at dusk
+SV-119 — A warning
+SV-123 — In their camp
+SV-124 — A gap in the watch
+SV-125 — In their camp
+SV-134 — An aurochs by the ford
+SV-135 — The mound goes up
+SV-136 — Copper from the hills
+SV-137 — Strangers with other pots
+SV-138 — Fire in the grass
+SV-140 — A smith with tin
+SV-141 — Bone dice
+SV-142 — A robbed grave
+SV-143 — The sturgeon
+SV-145 — Talk of timber houses
+SV-147 — How to lay the dead
+SV-148 — The potters' quarrel
+SV-154 — The snow comes early
+SV-155 — A wasting fever
+SV-156 — A stranger at dusk
+SV-157 — The river is low
+SV-158 — Meltwater
+SV-159 — Empty hunts
+SV-160 — Something at the herd
+SV-161 — The harvest fields
+SV-163 — Traders
+SV-164 — A wedding in the village
+SV-165 — A neighbor's child
+SV-167 — The long look
+SV-168 — A strange sky
+SV-169 — A house on fire
+SV-170 — A boundary
+SV-171 — Accused
+SV-173 — The herd coughs
+SV-174 — A child is missing
+SV-exile — Talk of driving you out
+leave-who — Who are you telling?
+leave-pack — What are you taking?
+leave-kin — Will they come?
+leave-dir — Which way?
