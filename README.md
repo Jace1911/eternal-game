@@ -157,6 +157,8 @@ The ids and titles are listed in `docs/scene-image-ids.txt`, one scene per line.
 
 ## After he leaves
 
+The bookmark at the top right of the title screen, labeled "Start at year 50", opens a life already at the putting-out: age 50, 1970 BC. If a save exists, it asks before replacing it. He is married to Ausa, with a teenage son and daughter. He can take all of them, only Ausa, only the children, or no one. People who come share the food on the map and age while he does not. People who stay are still alive in Danuwika.
+
 The last step of leaving opens a map, not four compass buttons. Most of the country is fog. A hex he has walked is in color. The next ring is only a silhouette. He taps a hex he can see, confirms the days, and walks. A river without a ford cannot be crossed. Food is a day per person. What he finds can be hunted, traded, joined, or used as the place for a shack. A new camp starts its own count of years. Living alone has no elders counting his face until visitors come back often enough to notice.
 
 ## Layout

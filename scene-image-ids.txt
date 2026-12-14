@@ -16,6 +16,8 @@ EX-child-older — Older than his father
 EX-court-warm — She looks at you
 EX-crisis — The council fire
 EX-deathbed — A child's deathbed
+EX-family-camp — The family at the fire
+EX-family-news — News from Danuwika
 EX-feign-slip — The ash fails
 EX-forced-out — They put you out
 EX-fort-ask — A line around the village
@@ -191,6 +193,9 @@ SV-117-reveal — Under the bandage, the seam
 SV-083-witnessed — A death witnessed in the party
 SV-083-news — A death brought as news
 EX-forced-out-wife-present — They put you out, wife present
+EX-forced-out-wife-only — They put you out, only the wife comes
+EX-forced-out-children — They put you out, only the children come
+EX-forced-out-farewell — They put you out, the family stays
 EX-map-find — What the ground holds
 scene-map-herd.jpg — a herd
 scene-map-kurgan.jpg — a kurgan
