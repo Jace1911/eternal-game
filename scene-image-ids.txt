@@ -160,3 +160,15 @@ leave-who — Who are you telling?
 leave-pack — What are you taking?
 leave-kin — Will they come?
 leave-dir — Which way?
+EX-wed-day-ausa — A day with your wife, Ausa
+EX-wed-day-berza — A day with your wife, Berza
+EX-wed-day-rudha — A day with your wife, Rudha
+EX-wed-day-rudha-child — A day with your wife, Rudha and a coughing child
+SV-062-snares — Another party's trail, fresh snares
+SV-062-standoff — Another party's trail, a standoff
+SV-072-fording — The river crossing, fording (scene-SV-072-fording.jpg, also scene-SV-066-fording.jpg)
+SV-072-armed-men — The river crossing, armed men (scene-generic.jpg)
+SV-117-reveal — Under the bandage, the seam
+SV-083-witnessed — A death witnessed in the party
+SV-083-news — A death brought as news
+EX-forced-out-wife-present — They put you out, wife present

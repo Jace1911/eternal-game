@@ -137,7 +137,11 @@ The design doc and the sheet disagree in a few places, or they leave a number op
 
 Every narrative card looks for a picture next to `index.html` (the same folder, no subfolder). The file is not inside the HTML.
 
-Name it `scene-<eventId>.jpg`. For event `SV-080` that is `scene-SV-080.jpg`. Use a 16:9 frame, about 1280×720, and keep the file under 250 KB. The phone crops it with `object-fit: cover`.
+Name it `scene-<eventId>.jpg`. For event `SV-080` that is `scene-SV-080.jpg`. A 3:2 frame, about 1536×1024 (1280×853 is fine), under 250 KB. The card crops it with `object-fit: cover`. Keep the protagonist's face out of the picture.
+
+Some cards try a beat file first: `scene-<eventId>-<beat>.jpg`, then a less specific beat if there is one, then `scene-<eventId>.jpg`, then `scene-generic.jpg`. A day with Rudha and a coughing child looks for `scene-EX-wed-day-rudha-child.jpg`, then `scene-EX-wed-day-rudha.jpg`. The river crossing's fording beat looks for `scene-SV-072-fording.jpg`, then `scene-SV-066-fording.jpg`. Its armed-men beat uses `scene-generic.jpg`. Wife beats are only used when that wife is in the scene.
+
+Portraits are separate: `portrait-<name>.jpg`, 2:3, about 640×960. The whole card is shown with `object-fit: contain`, not cropped. The names in use are `portrait-ausa.jpg`, `portrait-berza.jpg`, `portrait-rudha.jpg`, and `portrait-immortal.jpg`. A missing portrait is hidden.
 
 Until that file exists, the card uses `scene-generic.jpg`. If a request fails, that id is remembered for the rest of the session and later cards skip the missing file. A missing generic file leaves a dark earth-tone gradient in the box.
 
