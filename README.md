@@ -155,6 +155,10 @@ That name replaces `scene-<eventId>.jpg` for that card. The alt text is the even
 
 The ids and titles are listed in `docs/scene-image-ids.txt`, one scene per line.
 
+## After he leaves
+
+The last step of leaving opens a map, not four compass buttons. Most of the country is fog. A hex he has walked is in color. The next ring is only a silhouette. He taps a hex he can see, confirms the days, and walks. A river without a ford cannot be crossed. Food is a day per person. What he finds can be hunted, traded, joined, or used as the place for a shack. A new camp starts its own count of years. Living alone has no elders counting his face until visitors come back often enough to notice.
+
 ## Layout
 
 `src/engine` is the year, the effects, and the gates. It does not know about HTML. `src/ui.ts` and `src/map.ts` are the screen. `src/data/runtime-events.json` is what a played year reads. `data/sheets` is the source export of the Starting Village sheet.

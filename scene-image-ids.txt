@@ -2,6 +2,12 @@ EX-after-avoid — A path around you
 EX-after-bless — A blessing
 EX-after-dare — A dare
 EX-after-legend — The story they were told
+EX-alone-1 — Wolves at the shack
+EX-alone-2 — A storm on the roof
+EX-alone-3 — The long quiet
+EX-alone-4 — Herders passing
+EX-alone-5 — A cut and no healer
+EX-alone-6 — A stranger at the door
 EX-arrive-ford — The ford camp
 EX-ask-leave — They ask you to leave
 EX-birth — A birth in another house
@@ -24,8 +30,15 @@ EX-friend — A friend, or a rival
 EX-grace — A light word
 EX-grand-spirit — Not a grandfather
 EX-lean — A lean sharing
+EX-map-find — What the ground holds
 EX-ore-trip — The copper hills
 EX-road-day — On the road
+EX-settle-1 — A guest's bowl
+EX-settle-2 — Their winter stores
+EX-settle-3 — A remark about your face
+EX-settle-4 — They ask you to move on
+EX-settle-5 — They put you out of the camp
+EX-settle-6 — A winter share
 EX-signs-field — In the field
 EX-signs-hearth — At your own hearth
 EX-signs-kin — Beside the fact
@@ -37,6 +50,12 @@ EX-signs-trade — A tale from down the river
 EX-signs-winter — Who the winter took
 EX-signs-young — Do not stare
 EX-teach — Passing a craft on
+EX-wander-1 — A herd on the grass
+EX-wander-2 — A night without fire
+EX-wander-3 — Tracks that are not yours
+EX-wander-4 — A low kurgan
+EX-wander-5 — Weather on the open grass
+EX-wander-6 — A quarrel on the path
 EX-wed-day — A day with your wife
 SV-002 — A quiet year
 SV-003 — An ordinary year
@@ -172,3 +191,7 @@ SV-117-reveal — Under the bandage, the seam
 SV-083-witnessed — A death witnessed in the party
 SV-083-news — A death brought as news
 EX-forced-out-wife-present — They put you out, wife present
+EX-map-find — What the ground holds
+scene-map-herd.jpg — a herd
+scene-map-kurgan.jpg — a kurgan
+scene-map-ford-camp.jpg — the ford camp on the map
