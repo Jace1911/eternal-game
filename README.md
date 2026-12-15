@@ -159,7 +159,13 @@ The ids and titles are listed in `docs/scene-image-ids.txt`, one scene per line.
 
 The bookmark at the top right of the title screen, labeled "Start at year 50", opens a life already at the putting-out: age 50, 1970 BC. If a save exists, it asks before replacing it. He is married to Ausa, with a teenage son and daughter. He can take all of them, only Ausa, only the children, or no one. People who come share the food on the map and age while he does not. People who stay are still alive in Danuwika.
 
-The last step of leaving opens a map, not four compass buttons. Most of the country is fog. A hex he has walked is in color. The next ring is only a silhouette. He taps a hex he can see, confirms the days, and walks. A river without a ford cannot be crossed. Food is a day per person. What he finds can be hunted, traded, joined, or used as the place for a shack. A new camp starts its own count of years. Living alone has no elders counting his face until visitors come back often enough to notice.
+The last step of leaving opens a painted map of Europe and the lands around it: Scandinavia, the British Isles, Iberia, North Africa to the Sahara and the Nile, Anatolia, the Levant, Mesopotamia, Arabia, the Caucasus, Iran, and the steppe east to the Urals and the Aral Sea. The drawing is coast, river, and soft country. The hex grid is hidden. It is an H3 resolution-5 grid, about 17 km across a cell, used only to measure the walk, the fog, and the data. A tap drops a pin and draws the path. The round button in the corner centers on him and zooms to the walking view. The map also centers on him when it opens.
+
+Food is still counted per person. Open country is one day a cell, forest or hills two, marsh three, mountains four, desert two with a chance the water fails. Winter is slower. A river without a ford cannot be crossed. What he finds can be hunted, traded, joined, or used as the place for a shack. A new camp starts its own count of years. Living alone has no elders counting his face until visitors come back often enough to notice.
+
+The country is not inside `index.html`. These files sit next to it: `world/meta.json`, `world/terrain.png`, `world/lines.json.gz`, `world/settlements.json.gz`, and `world/tiles/*.bin.gz`. `?reveal=1` lifts the fog. A long press on the words "The country" does the same. Hex outlines stay off until "Show the hex grid" is pressed in that view.
+
+To grow the map to the whole world later, widen the box in `scripts/build-world.mjs` and run it again. Tiles are already named by their H3 parent, so new ground is new tiles, not a new program. The Black Sea and the Caspian use their modern shores. Mountain belts are named ranges, not a elevation grid. Generated village names are invented. Historical names and dates come from the settlements sheet in `data/world-src`.
 
 ## Layout
 
