@@ -188,7 +188,7 @@ EX-wed-day-rudha-child — A day with your wife, Rudha and a coughing child
 SV-062-snares — Another party's trail, fresh snares
 SV-062-standoff — Another party's trail, a standoff
 SV-072-fording — The river crossing, fording (scene-SV-072-fording.jpg, also scene-SV-066-fording.jpg)
-SV-072-armed-men — The river crossing, armed men (scene-generic.jpg)
+SV-072-armed-men — The river crossing, armed men (scene-SV-072.jpg, then scene-generic.jpg)
 SV-117-reveal — Under the bandage, the seam
 SV-083-witnessed — A death witnessed in the party
 SV-083-news — A death brought as news

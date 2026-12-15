@@ -139,7 +139,7 @@ Every narrative card looks for a picture next to `index.html` (the same folder, 
 
 Name it `scene-<eventId>.jpg`. For event `SV-080` that is `scene-SV-080.jpg`. A 3:2 frame, about 1536×1024 (1280×853 is fine), under 250 KB. The card crops it with `object-fit: cover`. Keep the protagonist's face out of the picture.
 
-Some cards try a beat file first: `scene-<eventId>-<beat>.jpg`, then a less specific beat if there is one, then `scene-<eventId>.jpg`, then `scene-generic.jpg`. A day with Rudha and a coughing child looks for `scene-EX-wed-day-rudha-child.jpg`, then `scene-EX-wed-day-rudha.jpg`. The river crossing's fording beat looks for `scene-SV-072-fording.jpg`, then `scene-SV-066-fording.jpg`. Its armed-men beat uses `scene-generic.jpg`. Wife beats are only used when that wife is in the scene.
+Some cards try a beat file first: `scene-<eventId>-<beat>.jpg`, then a less specific beat if there is one, then `scene-<eventId>.jpg`, then `scene-generic.jpg`. A day with Rudha and a coughing child looks for `scene-EX-wed-day-rudha-child.jpg`, then `scene-EX-wed-day-rudha.jpg`. The river crossing's fording beat looks for `scene-SV-072-fording.jpg`, then `scene-SV-066-fording.jpg`. Its armed-men beat looks for `scene-SV-072.jpg`, then `scene-generic.jpg`. Wife beats are only used when that wife is in the scene.
 
 Portraits are separate: `portrait-<name>.jpg`, 2:3, about 640×960. The whole card is shown with `object-fit: contain`, not cropped. The names in use are `portrait-ausa.jpg`, `portrait-berza.jpg`, `portrait-rudha.jpg`, and `portrait-immortal.jpg`. A missing portrait is hidden.
 
@@ -151,7 +151,7 @@ Several events can share one picture. On the event, set `image` to the filename:
 "image": "scene-wedding.jpg"
 ```
 
-That name replaces `scene-<eventId>.jpg` for that card. The alt text is the event title.
+That name is the fallback after `scene-<eventId>.jpg`. Raising a building looks for `scene-SV-045.jpg`, then `scene-building.jpg`. The alt text is the event title.
 
 The ids and titles are listed in `docs/scene-image-ids.txt`, one scene per line.
 
