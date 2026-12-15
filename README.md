@@ -167,6 +167,14 @@ The country is not inside `index.html`. These files sit next to it: `world/meta.
 
 To grow the map to the whole world later, widen the box in `scripts/build-world.mjs` and run it again. Tiles are already named by their H3 parent, so new ground is new tiles, not a new program. The Black Sea and the Caspian use their modern shores. Mountain belts are named ranges, not a elevation grid. Generated village names are invented. Historical names and dates come from the settlements sheet in `data/world-src`.
 
+On the road, **What you carry** lists kit, food, trade goods, rare finds, and marked places. Weight is 8, plus 4 for each person with him. He can drop things. Coin and silver stay hidden until 700 BC. Before that, trade is in goods.
+
+A living village has trades and a tech level from its culture and the year. A generated village's trades are fixed by its id. A historical place is richer. After he has met them, he can see what they make, including whether there is a smithy.
+
+Ask to stay opens a bargain. A skill they lack helps a lot. A skill they already have helps a little. Gifts leave his pack even if they refuse, and the same offer cannot be made again until he brings more, works a harvest or a hunt, or a year has passed. The screen says unlikely, possible, likely, or very likely. It never shows a percentage. His home language does not count as theirs. Word of a grave theft, or of help given on the road, reaches the next village. If they take him in, a craft they lacked can become his work there.
+
+Hunting can add a forest fur or a steppe hide. Foraging can add flint, salt, or herbs. A walked cell can hold a salt spring, an ore outcrop, amber, or pasture, and Mark it keeps the place. The same ground gives less the more often he works it. A grave, a lame beast, or a stray animal can put something in the pack. Trading pays more where they lack the good.
+
 ## Layout
 
 `src/engine` is the year, the effects, and the gates. It does not know about HTML. `src/ui.ts` and `src/map.ts` are the screen. `src/data/runtime-events.json` is what a played year reads. `data/sheets` is the source export of the Starting Village sheet.

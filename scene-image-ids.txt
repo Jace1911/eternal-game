@@ -35,7 +35,10 @@ EX-lean — A lean sharing
 EX-map-find — What the ground holds
 EX-messenger — A traveler from Danuwika
 EX-ore-trip — The copper hills
+EX-road-cache — A grave off the path
 EX-road-day — On the road
+EX-road-help — A traveler with a lame beast
+EX-road-stray — An animal with no one near it
 EX-settle-1 — A guest's bowl
 EX-settle-2 — Their winter stores
 EX-settle-3 — A remark about your face
