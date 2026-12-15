@@ -32,6 +32,8 @@ EX-friend — A friend, or a rival
 EX-grace — A light word
 EX-grand-spirit — Not a grandfather
 EX-lean — A lean sharing
+EX-local-look — A look you did not ask for
+EX-local-meet — A woman of this village
 EX-map-find — What the ground holds
 EX-messenger — A traveler from Danuwika
 EX-ore-trip — The copper hills
