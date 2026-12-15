@@ -175,6 +175,10 @@ Ask to stay opens a bargain. A skill they lack helps a lot. A skill they already
 
 Hunting can add a forest fur or a steppe hide. Foraging can add flint, salt, or herbs. A walked cell can hold a salt spring, an ore outcrop, amber, or pasture, and Mark it keeps the place. The same ground gives less the more often he works it. A grave, a lame beast, or a stray animal can put something in the pack. Trading pays more where they lack the good.
 
+On the road, time moves by season. Spring, summer, autumn, and winter are each a turn, and four of them make a year. He and anyone with him age when winter ends. Each season has 4 road actions, separate from a village's yearly points. Hunt takes 2. Forage, fishing, and a camp take 1. Travel takes 1 per leg, and a leg is one cell, or two when a spring ford is in flood or winter is on hard ground. A camp restores him and counts as shelter into the next season. Winter cuts the hunt and the gathering. With no shelter, he goes from fit to worn to weak, and someone with him can fall sick. Summer and autumn are the generous seasons. Before he lives the season, a forecast says whether food for the next one looks short, enough, or in reserve, and whether winter shelter is missing. Provisions on the road screen use those three words. Exact food days stay in the pack.
+
+A tap anywhere on land, however far, draws the route around rivers and through fords. It is not refused for distance. The bright part of the line is as far as this season's travel reaches. The pale part is the rest. The route stays until he taps a new place, which replaces it. Hunt, forage, and camp leave it in place. A discovery pauses it. Mark it and move on, and the season keeps walking. The map says how many seasons the whole way is, and about how much food it needs. The route is saved. Joining a village returns the game to years.
+
 ## Layout
 
 `src/engine` is the year, the effects, and the gates. It does not know about HTML. `src/ui.ts` and `src/map.ts` are the screen. `src/data/runtime-events.json` is what a played year reads. `data/sheets` is the source export of the Starting Village sheet.
